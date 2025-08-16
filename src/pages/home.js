@@ -12,7 +12,7 @@ const HomePage = () => {
                     <motion.h1 initial={{ opacity: 0, x: -150 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 1, ease: "easeOut" }}
-                        className="text-4xl font-semibold">Hello,</motion.h1>
+                        className="text-4xl font-semibold">Helloo,</motion.h1>
                     <div className="items-center justify-center">
                         <motion.div initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
